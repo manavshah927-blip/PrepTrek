@@ -1,8 +1,10 @@
 import axios from 'axios';
 
-// Resolve API base URL dynamically from VITE_API_URL or local '/api' proxy
+// Resolve API base URL: uses VITE_API_URL when provided, '/api' proxy in local dev, or Render backend in production
 const getBaseUrl = () => {
-  const envUrl = import.meta.env.VITE_API_URL || '';
+  const envUrl =
+    import.meta.env.VITE_API_URL ||
+    (import.meta.env.DEV ? '' : 'https://preptrek.onrender.com');
   if (envUrl) {
     const cleanUrl = envUrl.replace(/\/$/, '');
     return cleanUrl.endsWith('/api') ? cleanUrl : `${cleanUrl}/api`;

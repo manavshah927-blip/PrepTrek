@@ -1,7 +1,7 @@
 {
   "short_name": "PrepTrack",
-  "name": "PrepTrack - Entrance Exam Performance Analytics Platform",
-  "description": "Full-stack analytics platform for entrance exam aspirants tracking mock tests, accuracy, study timer, and chapter-wise mastery.",
+  "name": "PrepTrack - Course & Test Performance Analytics Platform",
+  "description": "Full-stack analytics platform for MBA, MSc, MCA, BCA, BBA, BSc, and BTech students tracking tests, accuracy, study timer, and chapter-wise mastery.",
   "icons": [
     {
       "src": "/favicon.svg",
